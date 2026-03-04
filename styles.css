@@ -1,0 +1,12 @@
+/* Chat bubbles ko round aur apple-style banane ke liye */
+.stChatMessage {
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #f0f2f6;
+    border-right: 1px solid #ddd;
+}
